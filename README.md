@@ -2,7 +2,9 @@
 
 A fully free and open-source Local Profile Assistant implementation for Android devices.
 
-__Google is threatening to lock down the Android platform in 2026. OpenEUICC and EasyEUICC, as Free Software projects, will never accept Google's proposed third-party developer verification flow. Join us in Keeping Android Open at <https://keepandroidopen.org/>.__
+__Google is threatening to lock down the Android platform in 2026. OpenEUICC and EasyEUICC, as Free Software projects,
+will never accept Google's proposed third-party developer verification flow. Join us in Keeping Android Open
+at <https://keepandroidopen.org/>.__
 
 There are two variants of this project, OpenEUICC and [EasyEUICC](https://easyeuicc.org):
 
@@ -61,12 +63,13 @@ git submodule update --init
 A file `keystore.properties` is required in the root directory. Template:
 
 ```ini
+storeType=JKS
+storeFile=/path/to/android/keystore.jks
 storePassword=my-store-password
 keyPassword=my-password
 keyAlias=my-key
 unprivKeyPassword=my-unpriv-password
 unprivKeyAlias=my-unpriv-key
-storeFile=/path/to/android/keystore
 ```
 
 Note that you must have a Java-compatible keystore generated first.
@@ -105,7 +108,8 @@ There are two ways to include OpenEUICC in your AOSP-based system image:
 
 # Documentation
 
-- [Deep Link](docs/DEEP-LINK.md) - How to use the `lpa:` deep link to call {Open/Easy}EUICC from other apps.
+- [Deep Link](docs/DEEP-LINK.md) - Use the `lpa:` deep link to call {Open/Easy}EUICC from other apps.
+- [Magisk Module FAQ](docs/MAGISK.md) - Install, configure, and troubleshoot the OpenEUICC Magisk module.
 
 # FAQs
 
